@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Appointments | BRIS</title>
+
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/appointments.css">
+
+</head>
+
+<body>
+
+    <!-- TOP NAVIGATION BAR -->
+
+    <header class="topbar">
+
+        <a class="brand" href="homepage.html">
+            <span class="brand-icon">✚</span>
+            BRIS
+        </a>
+
+        <div class="top-user">
+            <span aria-hidden="true">◉</span>
+            TEST1
+        </div>
+
+    </header>
+
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <nav aria-label="Main navigation">
+
+                <p class="menu-title">Main menu</p>
+
+                <a class="menu-item" href="homepage.html">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a class="menu-item disabled" href="profile.html" aria-disabled="true">
+
+                    <span>◉</span>
+                    My profile
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>♙</span>
+                    Patients
+                </a>
+
+                <a class="menu-item disabled" href="calendar.html" aria-disabled="true">
+                    <span>▣</span>
+                    Calendar
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>▤</span>
+                    Exam requests
+                </a>
+
+                <a class="menu-item active" href="appointments.html"aria-current="page">                  
+                    <span>☷</span>
+                    Appointments
+                </a>
+                 <!-- INTEGRATIONS -->
+
+                <p class="menu-title">Integrations</p>
+
+                <a class="menu-item"
+                   href="http://localhost:8042/">
+                    <span>⊞</span>
+                    Orthanc / PACS
+                </a>
+
+
+                <!-- ACCOUNT -->
+
+                <p class="menu-title">Account</p>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>⚙</span>
+                    Settings
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>↪</span>
+                    Logout
+                </a>
+
+            </nav>
+
+        </aside>
+
+        
+        <main class="content">
+
+            <p class="breadcrumb">Home / Appointments</p>
+
+            <h1>My Past Appointments</h1>
+
+            <p class="subtitle">
+                Find all the information about your past appointments.
+            </p>
+
+
+            <!-- APPOINTMENTS TABLE -->
+
+            <section class="appointments-panel">
+
+                <div class="table-header">
+
+                    <h2>Examination history</h2>
+
+                    <span class="appointment-count">
+                        5 examinations
+                    </span>
+
+                </div>
+
+
+                <div class="table-wrapper">
+
+                    <table class="appointments-table">
+
+                        <!-- TABLE HEADER -->
+
+                        <thead>
+
+                            <tr>
+                                <th scope="col">Examination</th>
+                                <th scope="col">Date</th>
+                                <th scope="col">Modality</th>
+                                <th scope="col">Medical images</th>
+                                <th scope="col">Radiology report</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <!-- TABLE CONTENT -->
+
+                        <tbody>
+
+                            <!-- APPOINTMENT 1 -->
+
+                            <tr>
+
+                                <td>Brain MRI</td>
+
+                                <td>24/11/2026</td>
+
+                                <td>
+                                    <span class="modality modality-mr">
+                                        MR
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-button image-button"
+                                            type="button" disabled>
+                                        View images
+                                    </button>
+                                </td>
+
+                                <td>
+                                    <button class="action-button report-button"
+                                            type="button" disabled>
+                                        View report
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- APPOINTMENT 2 -->
+
+                            <tr>
+
+                                <td>Chest X-ray</td>
+
+                                <td>12/11/2026</td>
+
+                                <td>
+                                    <span class="modality modality-cr">
+                                        CR
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-button image-button"
+                                            type="button" disabled>
+                                        View images
+                                    </button>
+                                </td>
+
+                                <td>
+                                    <button class="action-button report-button"
+                                            type="button" disabled>
+                                        View report
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- APPOINTMENT 3 -->
+
+                            <tr>
+
+                                <td>Abdominal CT</td>
+
+                                <td>03/11/2026</td>
+
+                                <td>
+                                    <span class="modality modality-ct">
+                                        CT
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-button image-button"
+                                            type="button" disabled>
+                                        View images
+                                    </button>
+                                </td>
+
+                                <td>
+                                    <button class="action-button report-button"
+                                            type="button" disabled>
+                                        View report
+                                    </button>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- APPOINTMENT 4 -->
+
+                            <tr>
+
+                                <td>Abdominal ultrasound</td>
+
+                                <td>19/10/2026</td>
+
+                                <td>
+                                    <span class="modality modality-us">
+                                        US
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-button image-button"
+                                            type="button" disabled>
+                                        View images
+                                    </button>
+                                </td>
+
+                                <td>
+                                    <span class="report-pending">
+                                        Pending
+                                    </span>
+                                </td>
+
+                            </tr>
+
+
+                            <!-- APPOINTMENT 5 -->
+
+                            <tr>
+
+                                <td>Knee MRI</td>
+
+                                <td>08/10/2026</td>
+
+                                <td>
+                                    <span class="modality modality-mr">
+                                        MRI
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="action-button image-button"
+                                            type="button" disabled>
+                                        View images
+                                    </button>
+                                </td>
+
+                                <td>
+                                    <button class="action-button report-button"
+                                            type="button" disabled>
+                                        View report
+                                    </button>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                BRIS — Radiology Information System
+            </footer>
+
+        </main>
+
+
+
+    </div>
+
+</body>
+
+</html>

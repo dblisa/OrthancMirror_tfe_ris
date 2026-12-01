@@ -1,0 +1,302 @@
+
+/* =========================================
+   1. APPOINTMENTS PANEL
+   ========================================= */
+
+.appointments-panel {
+    width: 100%;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   2. TABLE HEADER
+   ========================================= */
+
+.table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 22px 24px;
+    gap: 15px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.table-header h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.appointment-count {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   3. TABLE STRUCTURE
+   ========================================= */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.appointments-table {
+    width: 100%;
+    min-width: 720px;
+
+    border-collapse: collapse;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   4. COLUMN HEADERS
+   ========================================= */
+
+.appointments-table thead {
+    background: #23253a;
+}
+
+.appointments-table th {
+    padding: 18px 22px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* =========================================
+   5. TABLE ROWS
+   ========================================= */
+
+.appointments-table td {
+    padding: 20px 22px;
+
+    color: var(--text);
+
+    font-size: 14px;
+
+    border-bottom: 1px solid var(--border);
+
+    vertical-align: middle;
+}
+
+.appointments-table tbody tr {
+    background: var(--surface);
+
+    transition: background 0.2s ease;
+}
+
+.appointments-table tbody tr:nth-child(even) {
+    background: #25273a;
+}
+
+.appointments-table tbody tr:hover {
+    background: #34374f;
+}
+
+.appointments-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.appointments-table td:first-child {
+    font-weight: 600;
+}
+
+.appointments-table td:nth-child(2) {
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   6. MODALITIES
+   ========================================= */
+
+.modality {
+    display: inline-block;
+
+    min-width: 44px;
+
+    padding: 6px 12px;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    text-align: center;
+}
+
+
+/* Magnetic Resonance */
+
+.modality-mr {
+    background: #45365f;
+    color: #c4b5fd;
+}
+
+
+/* Computed Tomography */
+
+.modality-ct {
+    background: #533b31;
+    color: #fdba74;
+}
+
+
+/* Computed Radiography */
+
+.modality-cr {
+    background: #263e5e;
+    color: #93c5fd;
+}
+
+
+/* Ultrasound */
+
+.modality-us {
+    background: #25473f;
+    color: #6ee7b7;
+}
+
+
+/* Digital Radiography */
+
+.modality-dx {
+    background: #49364d;
+    color: #f0abfc;
+}
+
+
+/* =========================================
+   7. ACTION BUTTONS
+   ========================================= */
+
+.action-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 14px;
+
+    border-radius: 6px;
+    border: 1px solid transparent;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease,
+                border-color 0.2s ease;
+}
+
+
+/* Medical images button */
+
+.image-button {
+    background: #454060;
+    color: #c4b5fd;
+}
+
+.image-button:not(:disabled):hover {
+    background: #7855cf;
+    color: white;
+}
+
+
+/* Radiology report button */
+
+.report-button {
+    background: transparent;
+
+    color: var(--accent);
+    border-color: #66558c;
+}
+
+.report-button:not(:disabled):hover {
+    background: #454060;
+}
+
+.action-button:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+.action-button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   8. PENDING REPORT
+   ========================================= */
+
+.report-pending {
+    display: inline-block;
+
+    background: #3b3944;
+    color: var(--muted);
+
+    font-size: 12px;
+
+    padding: 7px 12px;
+    border-radius: 5px;
+}
+
+
+/* =========================================
+   9. RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 1100px) {
+
+    .appointments-table th,
+    .appointments-table td {
+        padding: 16px 14px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .table-header {
+        padding: 16px;
+    }
+
+    .table-header h2 {
+        font-size: 16px;
+    }
+
+    .appointments-table td {
+        font-size: 13px;
+    }
+
+    .action-button {
+        padding: 7px 10px;
+    }
+
+}

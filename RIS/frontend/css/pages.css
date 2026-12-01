@@ -1,0 +1,383 @@
+
+/* =========================================
+   1. VARIABLES
+   ========================================= */
+
+:root {
+    --background: #1c1e2d;
+    --surface: #282a3e;
+    --accent: #a78bfa;
+    --border: #414359;
+    --text: #eeeef5;
+    --muted: #a6a8bb;
+    --success: #62cda3;
+
+    --header-height: 60px;
+    --sidebar-width: 230px;
+}
+
+
+/* =========================================
+   2. GENERAL SETTINGS
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    font-size: 14px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+
+/* =========================================
+   3. TOP NAVIGATION BAR
+   ========================================= */
+
+.topbar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    z-index: 10;
+    height: var(--header-height);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 24px;
+
+    background: var(--surface);
+    border-bottom: 2px solid var(--accent);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.brand-icon {
+    background: #7855cf;
+    border-radius: 7px;
+    padding: 5px 9px;
+    color: white;
+}
+
+.top-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* =========================================
+   4. MAIN LAYOUT
+   ========================================= */
+
+.layout {
+    padding-top: var(--header-height);
+}
+
+
+/* =========================================
+   5. SIDEBAR
+   ========================================= */
+
+.sidebar {
+    position: fixed;
+
+    top: var(--header-height);
+    bottom: 0;
+    left: 0;
+
+    width: var(--sidebar-width);
+
+    overflow-y: auto;
+
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+
+    padding: 16px 12px;
+}
+
+.menu-title {
+    color: var(--muted);
+
+    font-size: 11px;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+
+    margin: 24px 12px 10px;
+    padding-bottom: 10px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 12px;
+    margin: 4px 0;
+
+    border-radius: 5px;
+
+    transition: background 0.2s;
+}
+
+.menu-item span {
+    width: 20px;
+    text-align: center;
+    font-size: 18px;
+    color: var(--muted);
+}
+
+.menu-item:hover {
+    background: #454060;
+}
+
+.menu-item.active {
+    background: #454060;
+    color: var(--accent);
+
+    border-left: 3px solid var(--accent);
+}
+
+.menu-item.active span {
+    color: var(--accent);
+}
+
+.menu-item.disabled {
+    cursor: default;
+    opacity: 0.7;
+}
+
+
+/* =========================================
+   6. MAIN CONTENT
+   ========================================= */
+
+.content {
+    margin-left: var(--sidebar-width);
+    padding: 32px;
+
+    min-height: calc(100vh - var(--header-height));
+}
+
+.breadcrumb,
+.subtitle,
+.muted,
+footer {
+    color: var(--muted);
+}
+
+.breadcrumb {
+    font-size: 12px;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 20px 0 8px;
+}
+
+.subtitle {
+    margin-bottom: 28px;
+}
+
+
+/* =========================================
+   7. INFORMATION PANELS
+   ========================================= */
+
+.panel {
+    background: var(--surface);
+
+    padding: 24px;
+    margin-bottom: 22px;
+
+    max-width: 1000px;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding-bottom: 22px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.avatar {
+    width: 76px;
+    height: 76px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: #514375;
+    color: #d7c6ff;
+
+    font-size: 25px;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 0 0 6px;
+}
+
+.profile-header p {
+    margin: 5px 0;
+}
+
+.status {
+    color: var(--success);
+    font-size: 13px;
+}
+
+h3 {
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+
+/* =========================================
+   8. PERSONAL INFORMATION
+   ========================================= */
+
+.info-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+    margin: 0;
+}
+
+dt {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.info-grid dd {
+    background: #202232;
+
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    padding: 12px;
+}
+
+
+/* =========================================
+   9. ACCOUNT INFORMATION
+   ========================================= */
+
+.account-info {
+    margin: 0;
+}
+
+.account-info div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 0;
+
+    border-top: 1px solid var(--border);
+}
+
+.account-info dt {
+    margin: 0;
+}
+
+.role {
+    color: var(--accent);
+}
+
+
+/* =========================================
+   10. FOOTER
+   ========================================= */
+
+footer {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 36px;
+}
+
+
+/* =========================================
+   11. RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        position: static;
+        width: auto;
+        border-right: 0;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4px;
+    }
+
+    .menu-title {
+        grid-column: 1 / -1;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .topbar {
+        padding: 0 14px;
+    }
+}

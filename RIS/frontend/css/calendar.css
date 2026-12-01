@@ -1,0 +1,255 @@
+
+/* =========================================
+   1. CALENDAR TOOLBAR
+   ========================================= */
+
+.calendar-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.calendar-toolbar h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.calendar-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.calendar-controls button {
+    background: var(--surface);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    padding: 10px 15px;
+
+    cursor: pointer;
+    font: inherit;
+}
+
+.calendar-controls button:hover {
+    background: #454060;
+}
+
+
+/* =========================================
+   2. CALENDAR LAYOUT
+   ========================================= */
+
+.calendar-layout {
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) 260px;
+
+    gap: 20px;
+    align-items: stretch;
+}
+
+
+/* =========================================
+   3. CALENDAR PANEL
+   ========================================= */
+
+.calendar-panel {
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =========================================
+   4. WEEKDAYS
+   ========================================= */
+
+.calendar-weekdays,
+.calendar-grid {
+    display: grid;
+
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.calendar-weekdays div {
+    text-align: center;
+    padding: 14px 4px;
+
+    color: var(--muted);
+    background: #23253a;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* =========================================
+   5. CALENDAR GRID
+   ========================================= */
+
+.calendar-grid {
+    flex: 1;
+
+    grid-auto-rows: minmax(100px, 1fr);
+
+    min-height: max(500px, calc(100vh - 320px));
+
+    gap: 1px;
+    background: var(--border);
+}
+
+.day-cell {
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: flex-end;
+
+    padding: 10px;
+
+    background: #2d3047;
+    color: var(--text);
+
+    font: inherit;
+    border: 0;
+
+    cursor: pointer;
+    min-width: 0;
+}
+
+.day-cell:not(.empty):hover {
+    background: #353955;
+}
+
+.day-cell.empty {
+    background: #23253a;
+    cursor: default;
+}
+
+.day-number {
+    width: 28px;
+    height: 28px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   6. TODAY
+   ========================================= */
+
+.day-cell.today .day-number {
+    background: #7855cf;
+    color: white;
+}
+
+
+/* =========================================
+   7. SELECTED DAY
+   ========================================= */
+
+.day-cell.selected {
+    background: #454060;
+
+    box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.day-cell:focus-visible,
+.calendar-controls button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -3px;
+}
+
+
+/* =========================================
+   8. RIGHT PANEL
+   ========================================= */
+
+.day-panel {
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    padding: 22px;
+}
+
+.day-panel h2 {
+    font-size: 18px;
+}
+
+#selected-date {
+    color: var(--accent);
+    line-height: 1.6;
+
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.no-events {
+    text-align: center;
+    color: var(--muted);
+
+    padding: 45px 0;
+}
+
+.no-events span {
+    font-size: 32px;
+}
+
+
+/* =========================================
+   9. RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 1100px) {
+
+    .calendar-layout {
+        grid-template-columns: minmax(0, 1fr) 210px;
+    }
+
+}
+
+@media (max-width: 950px) {
+
+    .calendar-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .calendar-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .calendar-grid {
+        grid-auto-rows: minmax(65px, 1fr);
+        min-height: 0;
+    }
+
+    .day-cell {
+        padding: 3px;
+    }
+
+    .day-number {
+        width: 24px;
+        height: 24px;
+    }
+
+}

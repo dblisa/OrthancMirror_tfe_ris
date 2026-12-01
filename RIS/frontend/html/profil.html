@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My profile | BRIS</title>
+
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+
+<body>
+
+    <!-- TOP NAVIGATION BAR -->
+
+    <header class="topbar">
+
+        <a class="brand" href="homepage.html">
+            <span class="brand-icon">✚</span>
+            BRIS
+        </a>
+
+        <div class="top-user">
+            <span aria-hidden="true">◉</span>
+            TEST1
+        </div>
+
+    </header>
+
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <nav aria-label="Main navigation">
+
+                <p class="menu-title">Main menu</p>
+
+                <a class="menu-item" href="homepage.html">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a class="menu-item active"
+                   href="profile.html"
+                   aria-current="page">
+                    <span>◉</span>
+                    My profile
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>♙</span>
+                    Patients
+                </a>
+
+                <a class="menu-item disabled" href="calendar.html" aria-disabled="true">
+                    <span>▣</span>
+                    Calendar
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>▤</span>
+                    Exam requests
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>☷</span>
+                    Worklists
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>▧</span>
+                    Reports
+                </a>
+
+
+                <!-- INTEGRATIONS -->
+
+                <p class="menu-title">Integrations</p>
+
+                <a class="menu-item"
+                   href="http://localhost:8042/">
+                    <span>⊞</span>
+                    Orthanc / PACS
+                </a>
+
+
+                <!-- ACCOUNT -->
+
+                <p class="menu-title">Account</p>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>⚙</span>
+                    Settings
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>↪</span>
+                    Logout
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="content">
+
+            <p class="breadcrumb">Home / My profile</p>
+
+            <h1>My profile</h1>
+
+            <p class="subtitle">
+                Manage your personal information and account.
+            </p>
+
+
+            <!-- PERSONAL INFORMATION -->
+
+            <section class="panel"
+                     aria-labelledby="personal-title">
+
+                <div class="profile-header">
+
+                    <div class="avatar" aria-hidden="true">
+                        AM
+                    </div>
+
+                    <div>
+                        <h2>TEST1</h2>
+
+                        <p class="muted">Statut = medecin(radiologiste/chrirurgin etc)patient</p>
+
+                        <p class="status">
+                            ● Active account
+                        </p>
+                    </div>
+
+                </div>
+
+                <h3 id="personal-title">
+                    Personal information
+                </h3>
+
+                <dl class="info-grid">
+
+                    <div>
+                        <dt>First name</dt>
+                        <dd>TEST</dd>
+                    </div>
+
+                    <div>
+                        <dt>Last name</dt>
+                        <dd>1</dd>
+                    </div>
+
+                    <div>
+                        <dt>Email</dt>
+                        <dd>test1@example.org</dd>
+                    </div>
+
+                    <div>
+                        <dt>Department</dt>
+                        <dd>test : Radiology</dd>
+                    </div>
+
+                </dl>
+
+            </section>
+
+
+            <!-- ACCOUNT INFORMATION -->
+
+            <section class="panel"
+                     aria-labelledby="account-title">
+
+                <h3 id="account-title">
+                    Account information
+                </h3>
+
+                <dl class="account-info">
+
+                    <div>
+                        <dt>Role</dt>
+                        <dd class="role">Statut</dd>
+                    </div>
+
+                    <div>
+                        <dt>Account status</dt>
+                        <dd class="status">Active</dd>
+                    </div>
+
+                </dl>
+
+            </section>
+
+
+            <footer>
+                BRIS — Radiology Information System
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

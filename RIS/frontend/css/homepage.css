@@ -4,7 +4,7 @@
 
 :root {
     --background: #070b20;
-    --blue: #2563eb;
+    --blue: #514375;
     --purple: #8b5cf6;
     --white: #ffffff;
     --muted: #b9c3d9;
@@ -79,8 +79,8 @@ body {
         ),
         linear-gradient(
             135deg,
-            #2563eb44,
-            #8b5cf633
+            #816bbb,
+            #7448db33
         );
 }
 
@@ -120,7 +120,7 @@ body {
 }
 
 .eyebrow {
-    color: #9cb8ff;
+    color: #a8c0ff;
     text-transform: uppercase;
     letter-spacing: 4px;
     font-size: 12px;
@@ -168,7 +168,7 @@ h1 {
 
 .button:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 25px #2563eb55;
+    box-shadow: 0 8px 25px #514375;
 }
 
 .button:focus-visible {

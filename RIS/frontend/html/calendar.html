@@ -1,0 +1,194 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Calendar | BRIS</title>
+
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/calendar.css">
+
+    <script src="../js/calendar.js" defer></script>
+</head>
+
+<body>
+
+    <!-- TOP NAVIGATION BAR -->
+    <header class="topbar">
+        <a class="brand" href="homepage.html">
+            <span class="brand-icon">✚</span>
+            BRIS
+        </a>
+
+        <div class="top-user">
+            <span aria-hidden="true">◉</span>
+            TEST1
+        </div>
+    </header>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <nav aria-label="Main navigation">
+
+                <p class="menu-title">Main menu</p>
+
+                <a class="menu-item" href="homepage.html">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a class="menu-item" href="profile.html">
+                    <span>◉</span>
+                    My profile
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>♙</span>
+                    Patients
+                </a>
+
+                <a class="menu-item active" href="calendar.html" aria-current="page">
+                    <span>▣</span>
+                    Calendar
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>▤</span>
+                    Exam requests
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>☷</span>
+                    Worklists
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>▧</span>
+                    Reports
+                </a>
+
+                <p class="menu-title">Integrations</p>
+
+                <a class="menu-item" href="http://localhost:8042/">
+                    <span>⊞</span>
+                    Orthanc / PACS
+                </a>
+
+                <p class="menu-title">Account</p>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>⚙</span>
+                    Settings
+                </a>
+
+                <a class="menu-item disabled" aria-disabled="true">
+                    <span>↪</span>
+                    Logout
+                </a>
+
+            </nav>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="content calendar-page">
+
+            <p class="breadcrumb">Home / Calendar</p>
+
+            <h1>Calendar</h1>
+
+            <p class="subtitle">
+                Manage your appointments.
+            </p>
+
+            <!-- CALENDAR TOOLBAR -->
+
+            <div class="calendar-toolbar">
+
+                <h2 id="month-label" aria-live="polite"></h2>
+
+                <div class="calendar-controls">
+
+                    <button id="today-button" type="button">
+                        Today
+                    </button>
+
+                    <button id="previous-month"
+                            type="button"
+                            aria-label="Previous month">
+                        &#10094;
+                    </button>
+
+                    <button id="next-month"
+                            type="button"
+                            aria-label="Next month">
+                        &#10095;
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CALENDAR AND RIGHT PANEL -->
+
+            <div class="calendar-layout">
+
+                <!-- CALENDAR -->
+
+                <section class="calendar-panel"
+                        aria-labelledby="month-label">
+
+                    <div class="calendar-weekdays">
+
+                        <div>Mon</div>
+                        <div>Tue</div>
+                        <div>Wed</div>
+                        <div>Thu</div>
+                        <div>Fri</div>
+                        <div>Sat</div>
+                        <div>Sun</div>
+
+                    </div>
+
+                    <!-- Generated dynamically by JavaScript -->
+
+                    <div id="calendar-grid"
+                        class="calendar-grid">
+                    </div>
+
+                </section>
+
+
+                <!-- RIGHT PANEL -->
+
+                <aside class="day-panel"
+                    aria-label="Appointments"
+                    aria-live="polite">
+
+                    <h2>Appointments</h2>
+
+                    <p id="selected-date"></p>
+
+                    <div class="no-events">
+
+
+                        <p>Nothing plan today</p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+
+            <footer>
+                BRIS — Radiology Information System
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>

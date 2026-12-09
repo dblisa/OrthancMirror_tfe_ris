@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recherche patient - BRIS</title>
+</head>
+
+<body>
+
+    <main>
+        <h1>Recherche d'un patient</h1>
+
+        <p>Rechercher un patient dans GNU Health.</p>
+
+        <form id="patient-search-form">
+            <label for="patient-name">
+                Nom, prénom ou identifiant du patient
+            </label>
+
+            <input
+                type="text"
+                id="patient-name"
+                name="name"
+                placeholder="Exemple : John Doe ou 1"
+                required
+            >
+
+            <button type="submit">
+                Rechercher
+            </button>
+        </form>
+
+        <section id="search-results">
+            <h2>Résultats de recherche</h2>
+            <p>Aucune recherche effectuée.</p>
+        </section>
+
+    </main>
+
+    <script src="/static/js/patient_search.js"></script>
+
+</body>
+</html>

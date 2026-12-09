@@ -1,0 +1,48 @@
+services:
+  database:
+    image: postgres:15-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_BOOTSTRAP_DB:-bris_test}
+      POSTGRES_USER: gnuhealth
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD manquant dans .env}
+    volumes:
+      - gh_test_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gnuhealth -d ${POSTGRES_BOOTSTRAP_DB:-bris_test}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks:
+      - gh-test-network
+
+  gnuhealth:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      database:
+        condition: service_healthy
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD manquant dans .env}
+      PGHOST: database
+      PGPORT: "5432"
+      PGUSER: gnuhealth
+      GNUHEALTH_DB_NAME: ${GNUHEALTH_DB_NAME:-gnuhealth}
+      GNUHEALTH_ADMIN_EMAIL: ${GNUHEALTH_ADMIN_EMAIL:?GNUHEALTH_ADMIN_EMAIL manquant dans .env}
+      GNUHEALTH_ADMIN_PASSWORD: ${GNUHEALTH_ADMIN_PASSWORD:?GNUHEALTH_ADMIN_PASSWORD manquant dans .env}
+    networks:
+      - gh-test-network
+    ports:
+      - "${GNUHEALTH_PORT:-8001}:8000"
+    volumes:
+      - gh_his_data:/opt/gnuhealth
+
+volumes:
+  gh_test_data:
+  gh_his_data:
+
+networks:
+  gh-test-network:
+    driver: bridge

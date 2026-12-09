@@ -1,4 +1,4 @@
-#!/home/linux/Documents/UCL2627/TFE_RIS/Orthanc/RIS/.venv/bin/python3
+#!/Users/lorisdognaux/Desktop/Memoire/OrthancMirror_tfe_ris/RIS/.venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
